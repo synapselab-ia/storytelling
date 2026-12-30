@@ -8,18 +8,23 @@ Execute a partir da raiz. Nenhum destes comandos chama APIs externas.
 python tools/bookctl.py list
 python tools/bookctl.py new meu-romance --title "Meu romance"
 python tools/bookctl.py status meu-romance
-python tools/bookctl.py context meu-romance --command write --include story/briefs/CHAPTER_01.md
-python tools/bookctl.py context meu-romance --command audit --all-sources
+python tools/bookctl.py change meu-romance
+python tools/bookctl.py change meu-romance --new sistema-de-magia
+python tools/bookctl.py context meu-romance --command apply --change
+python tools/bookctl.py context meu-romance --command apply --procedure write --include story/briefs/CHAPTER_01.md
+python tools/bookctl.py context meu-romance --command verify --procedure audit --all-sources
 python tools/bookctl.py validate
 python tools/bookctl.py validate meu-romance
 python -m unittest discover -s tools/tests -v
 ```
 
-`context` carrega regras globais, PROJECT.md, STATUS.md, adaptadores do livro e arquivos solicitados. Adicione todos os arquivos exigidos pelo projeto e pela tarefa usando --include; a ferramenta não decide relevância semântica. Com --all-sources, inclui Markdown recursivo de canon, story, editorial e manuscript (inclusive rascunhos rotulados pelas fontes); exclui generated e tests. O resultado é derivado e não é fonte de verdade. Redirecione para um arquivo em generated/ se necessário.
+`context` carrega regras globais, PROJECT.md, STATUS.md, adaptadores do livro e arquivos solicitados. Adicione todos os arquivos exigidos pelo projeto e pela tarefa usando --include; a ferramenta não decide relevância semântica. Com --all-sources, inclui Markdown recursivo de canon, story, editorial e manuscript (inclusive rascunhos rotulados pelas fontes); exclui generated, tests e changes. Use --change explicitamente para anexar o registro e os candidatos Markdown da alteração ativa, rotulados como não canônicos. --procedure carrega um procedimento interno quando necessário. O resultado é derivado e não é fonte de verdade. Redirecione para um arquivo em generated/ se necessário.
 
-`validate` verifica presença/estrutura dos documentos, camadas e catálogo de comandos. Erro estrutural retorna código 1. Não valida automaticamente fatos em prosa, timeline, POV, conhecimento ou revelações; esses exigem leitura contextual ou futuros dados estruturados com schemas e testes próprios. Um resultado OK não significa que um romance não possui furos.
+`validate` verifica presença/estrutura dos documentos, camadas, catálogo e registros de mudança (uma ativa, estados válidos e caminhos candidatos). Erro estrutural retorna código 1. Não valida automaticamente fatos em prosa, timeline, POV, conhecimento ou revelações; esses exigem leitura contextual ou futuros dados estruturados com schemas e testes próprios. Um resultado OK não significa que um romance não possui furos.
 
 `new` copia o template, preenche a identidade básica e registra o livro em projects/README.md. Não sobrescreve destino existente. Não registra um cânone inventado.
+
+`change` consulta o estado ativo ou inicializa um esqueleto de CHANGE.md e drafts/ com --new. O agente completa o registro e atualiza STATUS.md. O utilitário não aprova nem arquiva automaticamente; o fluxo público de cinco etapas governa isso.
 
 ## Auditor semântico externo (opcional)
 

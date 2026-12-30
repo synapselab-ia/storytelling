@@ -24,11 +24,13 @@ Adaptadores específicos:
 
 As regras canônicas dos agentes ficam em `.ai/`, para evitar duplicação entre fornecedores.
 
-## Comandos de produção
+## Ciclo de produção
 
-O [catálogo de comandos](.ai/commands/README.md) define onze operações portáveis, de criação e exploração a escrita, revisão, auditoria e retomada. Para usar em um chat, peça à IA que leia `START_HERE.md`, indique o livro e digite o comando. Exemplo: `$resume o-futuro-onde-te-perco`.
+O [fluxo de cinco comandos](.ai/commands/README.md) adapta a metodologia do OpenSpec à produção literária: `$explore`, `$propose`, `$apply`, `$verify`, `$archive`. A IA seleciona internamente os procedimentos de universo, personagens, trama, escrita, revisão e auditoria.
 
-Os comandos são protocolos de conversa, não necessariamente atalhos nativos do cliente. As [ferramentas locais](tools/README.md) auxiliam na seleção, inicialização, consulta, contexto e validação estrutural sem API.
+Para usar em um chat, peça à IA que leia START_HERE.md, selecione o livro (ou informe que deseja criar outro) e invoque o comando correspondente. Não há necessidade de instalar OpenSpec ou memorizar comandos adicionais.
+
+As alterações ficam em changes/active/ durante proposta, execução e verificação, e são consolidadas nas fontes oficiais ao arquivar. As [ferramentas locais](tools/README.md) são opcionais e não chamam APIs.
 
 ## Estrutura
 
@@ -37,7 +39,7 @@ storytelling/
 ├── START_HERE.md
 ├── AGENTS.md
 ├── GEMINI.md
-├── .ai/                   # regras, comandos e modelos
+├── .ai/                   # regras, etapas, procedimentos e modelos
 ├── editorial/
 ├── schemas/
 ├── tools/

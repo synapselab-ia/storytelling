@@ -1,4 +1,6 @@
-# $write
+# Procedimento: write
+
+> Procedimento interno selecionado pelo agente. As regras da etapa pública em .ai/commands/ prevalecem sobre instruções operacionais de persistência deste procedimento. Antes de $archive, alterações propostas ou aplicadas são candidatas em changes/active/; não promova canon ou prosa aprovada.
 
 **Objetivo:** produzir prosa original e consistente.
 
@@ -16,6 +18,6 @@ Durante a escrita:
 Depois:
 - Faça uma primeira verificação de ritmo, voz, continuidade e revelações; anote novos fatos relevantes como propostas, não canon.
 - Salve prosa conforme a convenção existente (`manuscript/`), usando `manuscript/drafts/` para rascunhos quando não houver convenção específica e o caminho oficial para texto aceito; não sobrescreva capítulo aprovado sem autorização.
-- Atualize STATUS.md se houver progresso relevante. Recomende $review e $audit antes da consolidação.
+- Atualize STATUS.md se houver progresso relevante. Recomende revisão literária e verificação de continuidade antes da consolidação.
 
 **Saída:** prosa e notas separadas, extensão real se medida, verificações e questões abertas.

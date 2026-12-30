@@ -1,4 +1,6 @@
-# $outline
+# Procedimento: outline
+
+> Procedimento interno selecionado pelo agente. As regras da etapa pública em .ai/commands/ prevalecem sobre instruções operacionais de persistência deste procedimento. Antes de $archive, alterações propostas ou aplicadas são candidatas em changes/active/; não promova canon ou prosa aprovada.
 
 **Objetivo:** transformar o enredo aprovado em plano executável.
 
@@ -9,4 +11,4 @@
 - Identifique decisões centrais pendentes e detalhes adaptáveis; não prescreva frases nem toda microação.
 - Use `story/briefs/` para briefs aprovados, seguindo a convenção do livro. Propostas inéditas ficam marcadas até aprovação. Consulte o modelo em `.ai/templates/CHAPTER_BRIEF.md`.
 
-**Saída:** brief/outline, dependências bloqueantes e condição para iniciar $write.
+**Saída:** brief/outline, dependências bloqueantes e condição para iniciar produção de prosa.

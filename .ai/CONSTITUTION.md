@@ -44,3 +44,8 @@ Estas regras valem para todos os projetos deste repositório.
 23. Validadores determinísticos têm prioridade sobre julgamentos estilísticos de LLM.
 24. Alertas semânticos devem ser tratados como hipóteses a revisar, não como fatos automáticos.
 25. Um agente não deve declarar que o projeto está consistente sem verificar os arquivos relevantes à afirmação.
+
+## Ciclo de mudanças
+
+26. O fluxo público utiliza cinco etapas; execução e verificação intermediárias não promovem candidatos para canon, story ou manuscrito aprovados.
+27. Preserve uma trilha verificável da mudança até `$archive`, sem sobrescrever uma base que tenha sido alterada desde a proposta.

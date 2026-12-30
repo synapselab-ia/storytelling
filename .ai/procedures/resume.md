@@ -1,4 +1,6 @@
-# $resume
+# Procedimento: resume
+
+> Procedimento interno selecionado pelo agente. As regras da etapa pública em .ai/commands/ prevalecem sobre instruções operacionais de persistência deste procedimento. Antes de $archive, alterações propostas ou aplicadas são candidatas em changes/active/; não promova canon ou prosa aprovada.
 
 **Objetivo:** retomar um livro sem recomeçar a criação nem depender da memória do chat.
 

@@ -31,3 +31,11 @@
 2. Estruturar fatos, eventos, conhecimento, revelações e estados quando a forma dos dados estiver clara.
 3. Implementar os validadores narrativos objetivos sobre schemas e fixtures específicos, sem converter julgamentos literários em falsas certezas.
 4. Avaliar adaptadores nativos por cliente, mantendo a fonte de verdade comum em .ai/commands/.
+
+
+## Evolução: ciclo simplificado (2026-12-30)
+
+- Os 11 antigos comandos foram convertidos em procedimentos internos; o catálogo público passou a ter cinco etapas, inspiradas no OpenSpec.
+- Cada alteração tem CHANGE.md e candidatos isolados; a promoção para as fontes oficiais ocorre somente no arquivo, depois de verificação registrada e conferência da base.
+- A CLI suporta consulta e inicialização de mudanças e anexação explicitamente rotulada de candidatos ao contexto. Não automatiza aprovação, promoção ou avaliação semântica.
+- Os livros existentes não foram migrados ou editados. O auditor externo continua opcional.

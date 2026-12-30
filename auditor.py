@@ -11,7 +11,7 @@ DEFAULT_AUDIT_MODELS = ("gemini-3.7-flash", "gemini-3.6-flash")
 
 
 def build_context(project: Path) -> str:
-    return markdown_context(ROOT, project, all_sources=True, command="audit")
+    return markdown_context(ROOT, project, all_sources=True, command="verify", procedure="audit")
 
 
 def audit_models() -> tuple[str, ...]:

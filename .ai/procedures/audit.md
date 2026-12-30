@@ -1,4 +1,6 @@
-# $audit
+# Procedimento: audit
+
+> Procedimento interno selecionado pelo agente. As regras da etapa pública em .ai/commands/ prevalecem sobre instruções operacionais de persistência deste procedimento. Antes de $archive, alterações propostas ou aplicadas são candidatas em changes/active/; não promova canon ou prosa aprovada.
 
 **Objetivo:** encontrar inconsistências verificáveis sem substituir julgamento editorial.
 

@@ -61,4 +61,6 @@ Siga `.ai/PRECEDENCE.md`. Se o conflito não puder ser resolvido deterministicam
 
 ## 8. Comandos de trabalho
 
-Interprete `$new`, `$explore`, `$worldbuild`, `$character`, `$plot`, `$outline`, `$write`, `$review`, `$audit`, `$canon` e `$resume` conforme o catálogo em [.ai/commands/README.md](.ai/commands/README.md). Eles funcionam como instruções de conversa após carregar este repositório; não dependem de um aplicativo ou API específicos.
+Use somente os cinco comandos públicos: `$explore`, `$propose`, `$apply`, `$verify` e `$archive`, definidos no [catálogo](.ai/commands/README.md). Selecione internamente os procedimentos de universo, personagens, trama, escrita, revisão e auditoria conforme a tarefa. Antes de retomar, leia a alteração ativa em changes/active/ (quando existir) e informe seu estado; não avance automaticamente.
+
+As mudanças são isoladas até o arquivo: CHANGE.md e drafts/ não são canon. Depois de verificar e receber a solicitação de arquivo, consolide apenas os resultados autorizados nas fontes apropriadas. Livros existentes não exigem migração.

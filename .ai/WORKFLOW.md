@@ -1,61 +1,36 @@
 # Global Workflow
 
-Este é o ciclo padrão para qualquer tarefa narrativa no repositório.
+O ciclo público do Storytelling é `$explore → $propose → $apply → $verify → $archive`.
+Leia o catálogo em .ai/commands/README.md e a etapa solicitada. Os procedimentos literários especializados em .ai/procedures/ são selecionados internamente pelo agente, sem novos comandos para o autor.
 
-## 1. Selecionar projeto
+## 1. Seleção e contexto
 
-Leia `START_HERE.md`, identifique `projects/<slug>/` e carregue `PROJECT.md` + `STATUS.md`.
+Identifique o livro e leia PROJECT.md, STATUS.md, adaptadores locais e fontes obrigatórias. Em livro novo, não importe canon de projeto existente. Se houver uma mudança ativa, recupere seu CHANGE.md. Carregue apenas o contexto necessário à tarefa, exceto quando a verificação ampla exigir mais.
 
-## 2. Classificar a tarefa
+## 2. Alterações isoladas
 
-Determine se a solicitação é principalmente:
+O livro permanece dividido em canon/, story/, editorial/, manuscript/, generated/ e tests/. Mudanças em discussão/aplicação ficam em changes/active/<id>/, com CHANGE.md e drafts/ espelhando os destinos autorizados. Uma mudança ativa por livro por padrão. Não é necessário criar essas pastas em livros existentes antes da primeira proposta.
 
-- exploração de ideia;
-- decisão de canon;
-- planejamento estrutural;
-- outline de capítulo/cena;
-- escrita de prosa;
-- revisão;
-- auditoria;
-- alteração de canon;
-- manutenção técnica.
+- Explore: alternativas, sem alterar fonte aprovada.
+- Propose: objetivos, decisões, impacto, critérios, tarefas e baseline.
+- Apply: execução da proposta expressamente autorizada, em candidatos.
+- Verify: verificação dos candidatos e da base; não publicar.
+- Archive: promoção dos resultados verificados e registro histórico em changes/archive/<id>/.
 
-Não trate brainstorming como canon aprovado sem registro explícito. Se houver um comando explícito ou intenção equivalente, use o procedimento em `.ai/commands/` conforme o catálogo. Selecione apenas o procedimento pertinente.
+Não pule etapas nem valide trabalho que não foi feito. Não trate decisões de brainstorming ou drafts como canon. O registro de mudanças é operacional, não fonte narrativa de autoridade. STATUS.md pode ser atualizado durante o ciclo para retomar o trabalho; não registra candidato como fato aprovado.
 
-## 3. Construir contexto mínimo suficiente
+## 3. Regras de qualidade
 
-Carregue apenas o necessário para a tarefa, priorizando:
-
-- regras editoriais aplicáveis;
-- personagens presentes;
-- conhecimento atual;
-- timeline relevante;
-- estado atual de entidades;
-- revelações permitidas/proibidas;
-- cenas anteriores necessárias para continuidade.
-
-Contexto obrigatório deve ser determinístico. Busca semântica pode complementar, nunca substituir fatos críticos.
-
-## 4. Executar
-
-Ao escrever ou revisar, preserve as restrições carregadas. Quando uma exigência do usuário conflitar com canon existente, aponte o impacto antes de consolidar a alteração.
-
-## 5. Validar
+Preserve timeline, POV, conhecimento, revelações, estado, relações, causalidade e voz. Se houver conflito entre a proposta e canon, use PRECEDENCE.md, identifique o impacto e solicite decisão se for relevante/fora de escopo. Detalhes explicitamente delegados não requerem aprovações repetitivas.
 
 Quando existirem validadores para a tarefa, execute-os. Diferencie:
 
-- ERROR: inconsistência objetiva ou regra bloqueante;
+- ERROR: inconsistência demonstrável ou regra bloqueante;
 - WARNING: suspeita semântica/editorial que requer julgamento;
 - INFO: observação não bloqueante.
 
-## 6. Consolidar
+Não confunda teste estrutural e verificação literária. Registre escopo e limitações reais.
 
-Após mudança aprovada:
+## 4. Continuidade e arquivos
 
-- atualize os arquivos-fonte adequados;
-- atualize `STATUS.md` se houver mudança de estágio, decisão ou próximo passo;
-- não use `generated/` para registrar decisões permanentes.
-
-## 7. Continuidade entre chats
-
-Ao encerrar uma etapa importante, o repositório deve conter informação suficiente para que outro agente retome o trabalho sem acesso ao chat anterior.
+O Git é a fonte persistente. Cada mudança deve registrar o que está aprovado, o que está em candidatura, quais arquivos serão afetados e seu próximo passo. Nunca substitua uma fonte alterada desde a base sem reconciliar e verificar. Antes de arquivar, confira se os candidatos ainda são os verificados. Não inicie outra mudança por conta própria.

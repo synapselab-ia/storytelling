@@ -28,3 +28,6 @@ projects/<slug>/
 ```
 
 `canon/`, `story/` e `manuscript/` são conceitualmente diferentes. Não use manuscrito como banco de canon.
+
+
+Mudanças operacionais usam `changes/active/<id>/` e `changes/archive/<id>/`, criados conforme a necessidade. O conteúdo de changes/ não é canon.

@@ -4,6 +4,10 @@
 
 Concepção. Definir premissa e direção criativa.
 
+## Alteração ativa
+
+Nenhuma. Quando houver, registre o caminho de changes/active/<id>/CHANGE.md, estado e próximo comando.
+
 ## Last consolidated decisions
 
 - 
@@ -18,7 +22,7 @@ Concepção. Definir premissa e direção criativa.
 
 ## Next recommended step
 
-Executar `$explore` para definir a premissa e os objetivos narrativos.
+Executar `$explore` e, quando a direção estiver clara, `$propose`.
 
 ## Resume instructions for a new chat
 

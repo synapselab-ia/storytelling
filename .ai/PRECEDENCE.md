@@ -24,3 +24,7 @@ Quando duas fontes entrarem em conflito, aplique esta ordem de autoridade dentro
 Regras globais definem processo e princípios compartilhados. O canon e as regras narrativas específicas de um livro pertencem ao projeto.
 
 Uma regra global não deve inventar fatos narrativos. Uma regra específica do projeto pode especializar orientações editoriais genéricas, mas não pode violar regras de integridade do repositório.
+
+## Alterações em andamento
+
+`changes/active/` e `changes/archive/` são registros de trabalho e histórico, não novas camadas canônicas. Candidatos verificados só passam a ter a autoridade de seu destino quando consolidados por `$archive`. STATUS.md é orientador do estágio, não substitui fatos canônicos. Durante `$verify`, compare a base oficial com os candidatos de forma explícita e separada.

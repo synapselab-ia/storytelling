@@ -2,7 +2,7 @@
 
 ## Current stage
 
-Describe the current development stage.
+Concepção. Definir premissa e direção criativa.
 
 ## Last consolidated decisions
 
@@ -18,7 +18,7 @@ Describe the current development stage.
 
 ## Next recommended step
 
-Describe the single best next action.
+Executar `$explore` para definir a premissa e os objetivos narrativos.
 
 ## Resume instructions for a new chat
 

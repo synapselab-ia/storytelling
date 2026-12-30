@@ -1,59 +1,17 @@
+from __future__ import annotations
+
+import argparse
 import os
 from pathlib import Path
 
-from google import genai
-from google.genai import errors
 
-PROJECT_ROOT = Path("projects/o-futuro-onde-te-perco")
-
-GLOBAL_CONTEXT = [
-    Path("START_HERE.md"),
-    Path(".ai/CONSTITUTION.md"),
-    Path(".ai/PRECEDENCE.md"),
-    Path(".ai/WORKFLOW.md"),
-    Path("editorial/GLOBAL_WRITING_RULES.md"),
-]
-
-PROJECT_CONTEXT = [
-    PROJECT_ROOT / "PROJECT.md",
-    PROJECT_ROOT / "STATUS.md",
-]
+from tools.bookctl import ROOT, markdown_context, project_path
 
 DEFAULT_AUDIT_MODELS = ("gemini-3.7-flash", "gemini-3.6-flash")
 
 
-def existing_markdown_files(directory: Path) -> list[Path]:
-    if not directory.exists():
-        return []
-    return sorted(path for path in directory.glob("*.md") if path.is_file())
-
-
-def read_context(paths: list[Path]) -> str:
-    sections: list[str] = []
-    missing: list[str] = []
-
-    for path in paths:
-        if not path.exists():
-            missing.append(str(path))
-            continue
-        sections.append(f"\n\n===== {path} =====\n{path.read_text(encoding='utf-8')}")
-
-    if missing:
-        print("WARNING: arquivos de contexto ausentes:")
-        for path in missing:
-            print(f"- {path}")
-
-    return "".join(sections)
-
-
-def build_context() -> str:
-    paths = list(GLOBAL_CONTEXT)
-    paths.extend(PROJECT_CONTEXT)
-    paths.extend(existing_markdown_files(PROJECT_ROOT / "canon"))
-    paths.extend(existing_markdown_files(PROJECT_ROOT / "story"))
-    paths.extend(existing_markdown_files(PROJECT_ROOT / "editorial"))
-    paths.extend(existing_markdown_files(PROJECT_ROOT / "manuscript"))
-    return read_context(paths)
+def build_context(project: Path) -> str:
+    return markdown_context(ROOT, project, all_sources=True, command="audit")
 
 
 def audit_models() -> tuple[str, ...]:
@@ -63,7 +21,9 @@ def audit_models() -> tuple[str, ...]:
     return DEFAULT_AUDIT_MODELS
 
 
-def generate_report(client: genai.Client, prompt: str) -> tuple[str, str]:
+def generate_report(client, prompt: str) -> tuple[str, str]:
+    from google.genai import errors
+
     last_server_error: errors.ServerError | None = None
     attempted: set[str] = set()
 
@@ -88,11 +48,15 @@ def generate_report(client: genai.Client, prompt: str) -> tuple[str, str]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Auditoria externa opcional (envia contexto ao Gemini).")
+    parser.add_argument("--project", help="slug do livro; obrigatório se houver múltiplos")
+    args = parser.parse_args()
+    project = project_path(ROOT, args.project)
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY não configurada")
 
-    context = build_context()
+    context = build_context(project)
     if not context.strip():
         raise RuntimeError("Nenhum contexto narrativo encontrado para auditoria")
 
@@ -120,10 +84,12 @@ CONTEXTO VERSIONADO:
 {context}
 """
 
+    from google import genai
+
     client = genai.Client(api_key=api_key)
     model, report = generate_report(client, prompt)
 
-    print(f"--- RELATÓRIO DE AUDITORIA NARRATIVA ({model}) ---")
+    print(f"--- RELATÓRIO DE AUDITORIA NARRATIVA ({project.name}, {model}) ---")
     print(report)
 
 

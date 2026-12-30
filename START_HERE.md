@@ -9,6 +9,7 @@ Antes de editar qualquer projeto, leia:
 1. `.ai/CONSTITUTION.md`
 2. `.ai/PRECEDENCE.md`
 3. `.ai/WORKFLOW.md`
+4. `.ai/commands/README.md` e o procedimento do comando solicitado (quando aplicável)
 
 Se estiver usando um cliente que reconheça arquivos próprios de instrução, leia também o adaptador correspondente (`AGENTS.md` ou `GEMINI.md`). Esses adaptadores não substituem as regras centrais.
 
@@ -57,3 +58,7 @@ Arquivos derivados, índices, relatórios e context packs devem ficar em `genera
 ## 7. Em caso de conflito
 
 Siga `.ai/PRECEDENCE.md`. Se o conflito não puder ser resolvido deterministicamente, pare a alteração conflitante e registre o problema em vez de inventar uma solução.
+
+## 8. Comandos de trabalho
+
+Interprete `$new`, `$explore`, `$worldbuild`, `$character`, `$plot`, `$outline`, `$write`, `$review`, `$audit`, `$canon` e `$resume` conforme o catálogo em [.ai/commands/README.md](.ai/commands/README.md). Eles funcionam como instruções de conversa após carregar este repositório; não dependem de um aplicativo ou API específicos.

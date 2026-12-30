@@ -41,3 +41,11 @@ Record what belongs to this book and what explicitly does not.
 - Derived material: `generated/`
 
 Do not use this file as a dumping ground for every fact. It is the high-level orientation document for a new agent.
+
+## Direção editorial
+
+- POV, pessoa e tempo narrativo:
+- Voz e público:
+- Regras editoriais específicas:
+
+Decisões pendentes podem ficar em `story/DECISIONS_PENDING.md`. Decisões significativas aprovadas devem ser registradas em `story/DECISION_LOG.md`.

@@ -20,7 +20,7 @@ Determine se a solicitação é principalmente:
 - alteração de canon;
 - manutenção técnica.
 
-Não trate brainstorming como canon aprovado sem registro explícito.
+Não trate brainstorming como canon aprovado sem registro explícito. Se houver um comando explícito ou intenção equivalente, use o procedimento em `.ai/commands/` conforme o catálogo. Selecione apenas o procedimento pertinente.
 
 ## 3. Construir contexto mínimo suficiente
 

@@ -7,6 +7,7 @@ Leia e obedeça as regras centrais compartilhadas:
 @./.ai/CONSTITUTION.md
 @./.ai/PRECEDENCE.md
 @./.ai/WORKFLOW.md
+@./.ai/commands/README.md
 @./START_HERE.md
 
 ## Escopo

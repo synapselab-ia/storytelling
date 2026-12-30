@@ -24,14 +24,20 @@ Adaptadores específicos:
 
 As regras canônicas dos agentes ficam em `.ai/`, para evitar duplicação entre fornecedores.
 
-## Estrutura prevista
+## Comandos de produção
+
+O [catálogo de comandos](.ai/commands/README.md) define onze operações portáveis, de criação e exploração a escrita, revisão, auditoria e retomada. Para usar em um chat, peça à IA que leia `START_HERE.md`, indique o livro e digite o comando. Exemplo: `$resume o-futuro-onde-te-perco`.
+
+Os comandos são protocolos de conversa, não necessariamente atalhos nativos do cliente. As [ferramentas locais](tools/README.md) auxiliam na seleção, inicialização, consulta, contexto e validação estrutural sem API.
+
+## Estrutura
 
 ```text
 storytelling/
 ├── START_HERE.md
 ├── AGENTS.md
 ├── GEMINI.md
-├── .ai/
+├── .ai/                   # regras, comandos e modelos
 ├── editorial/
 ├── schemas/
 ├── tools/

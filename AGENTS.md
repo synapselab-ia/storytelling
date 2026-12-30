@@ -7,6 +7,7 @@ A fonte de verdade das regras operacionais está em:
 - `.ai/CONSTITUTION.md`
 - `.ai/PRECEDENCE.md`
 - `.ai/WORKFLOW.md`
+- `.ai/commands/README.md` (roteamento de comandos de conversa)
 
 Antes de editar qualquer livro, siga `START_HERE.md`.
 

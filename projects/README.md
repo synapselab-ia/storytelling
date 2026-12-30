@@ -5,6 +5,7 @@ Cada subdiretório representa um livro independente.
 ## Projetos ativos
 
 - `o-futuro-onde-te-perco/` — **O Futuro Onde Te Perco** *(título provisório)*. Romance contemporâneo/sobrenatural em pré-produção.
+- `protocolo-2083/` — **Protocolo 2083** *(título provisório)*. Saga de ficção científica e fantasia de sobrevivência extrema em concepção.
 
 ## Regras
 
